@@ -31,7 +31,9 @@ const nextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
-  allowedDevOrigins: ["192.168.150.177"],
+  agentRules: false,
+  experimental: { agentUpgrade: false },
+  allowedDevOrigins: ["192.168.70.177"],
   async headers() {
     return [{ source: "/(.*)", headers }];
   },
